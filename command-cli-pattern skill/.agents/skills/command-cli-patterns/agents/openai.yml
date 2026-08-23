@@ -1,0 +1,5 @@
+# OpenAI Agent Configuration
+model: "gpt-4o"
+temperature: 0.2
+instructions: |
+  Follow production Commander.js patterns. Ensure commands are structured into modular factories with clean option validation, custom error output, and async action support.

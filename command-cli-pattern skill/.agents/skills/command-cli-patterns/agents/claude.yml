@@ -1,0 +1,10 @@
+---
+name: command-cli-patterns
+tools:
+  - run_command
+  - view_file
+  - replace_file_content
+  - write_to_file
+instructions: |
+  Apply production Commander.js patterns when generating or refactoring Command Line Interfaces (CLIs).
+  Structure commands modularly, use typed option parsers, configure graceful exit handling (SIGINT/130), and ensure async parseAsync error handling.

@@ -1,0 +1,38 @@
+{
+  "name": "@abdul2467/command-cli-patterns-skill",
+  "version": "1.0.0",
+  "description": "Universal multi-agent skill for Commander/Yargs flag parsing, subcommand hierarchies, POSIX arguments, and CLI exit codes.",
+  "main": "index.js",
+  "bin": {
+    "command-cli-patterns-skill": "./bin/install.js"
+  },
+  "type": "module",
+  "keywords": [
+    "commander",
+    "cli-patterns",
+    "flag-parser",
+    "subcommands",
+    "agent-skill"
+  ],
+  "author": "Abdul Malik",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Abdul2467/command-cli-patterns-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Abdul2467/command-cli-patterns-skill/issues"
+  },
+  "homepage": "https://github.com/Abdul2467/command-cli-patterns-skill#readme",
+  "files": [
+    ".agents",
+    ".claude",
+    ".cursor",
+    ".kilo",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "index.js",
+    "bin"
+  ]
+}

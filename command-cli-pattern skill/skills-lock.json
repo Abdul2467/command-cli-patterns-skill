@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "command-cli-patterns": {
+      "source": "Abdul2467/command-cli-patterns",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/command-cli-patterns/SKILL.md",
+      "computedHash": "e83f2a1b9c4d7e6f5a0b3c2d1e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f"
+    }
+  }
+}
